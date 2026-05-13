@@ -22,8 +22,8 @@ Apasionado por el código limpio, la automatización y el análisis de datos.
 
 ### 📖 Autor
 
-- 📘 [Guía Definitiva de GitHub] — Para developers que quieren hacer las cosas bien
-- 🚀 [GitHub Avanzado] — Para developers con experiencia
+- 📘 [Manual de supervivencia en Github] — Para developers que quieren hacer las cosas bien
+- 🚀 [GitHub Avanzado] — Para developers con experiencia (proximamente...)
 
 ---
 
@@ -59,8 +59,8 @@ Passionate about clean code, automation and data analysis.
 
 ### 📖 Author
 
-- 📘 [The Definitive GitHub Guide] — For developers who want to do things right
-- 🚀 [GitHub Advanced] — For experienced developers
+- 📘 [GitHub Survival Guide] — For developers who want to do things right
+- 🚀 [GitHub Advanced] — For experienced developers (coming soon...)
 
 ---
 
